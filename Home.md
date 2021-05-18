@@ -1,2 +1,4 @@
-Welcome to the Project-2-Hard-Days-Byte wiki!
-# hello clarice
+Amplifire - Hard Day's Byte
+Project 2 - Asteria Deep Space Mining
+
+## [Documentation]()
