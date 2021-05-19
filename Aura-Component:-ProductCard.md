@@ -24,6 +24,6 @@ Container to display information of Asteria Products.
 
 ### Events
 #### Registered
-|Name|Type|
-|-|-|
-|addInventoryEvent|AddInventory|
+|Name|Type|Purpose
+|-|-|-|
+|addInventoryEvent|AddInventory|Fires Event to add inventory to Global List|
