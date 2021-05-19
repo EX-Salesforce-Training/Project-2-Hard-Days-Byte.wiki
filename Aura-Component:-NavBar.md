@@ -1,4 +1,4 @@
-# NavBar
+# Navigation Bar
 Component that displays the navigation bar; navbar options depend on if user is guest or partner.
 
 ### Controller Methods
