@@ -1,2 +1,2 @@
 # Homepage Container
-Container for the User Homepage Application.
+Container for the User Homepage.
