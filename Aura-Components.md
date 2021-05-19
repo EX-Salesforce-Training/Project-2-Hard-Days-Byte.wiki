@@ -7,6 +7,7 @@
 - [Header](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-Header)
 - [HomePage](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-HomePage)
 - [InventoryList](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-InventoryList)
+- [LeadCreate](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-LeadCreate)
 - [NavBar](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-NavBar)
 - [OpenCases](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-OpenCases)
 - [ProductCard](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Component:-ProductCard)
