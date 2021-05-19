@@ -30,6 +30,6 @@ Component that displays the navigation bar; navbar options depend on if user is 
 |SendCurrentPage|c:NavBarClick|Sends the currentPage parameter to the CurrentPage component to handle displaying current page.|
 
 #### Handled
-|Name|Action|
-|-|-|
-|init|doInit|
+|Name|Event|Action|
+|-|-|-|
+|init|--|doInit|
