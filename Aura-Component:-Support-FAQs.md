@@ -24,6 +24,6 @@ Component that displays an intro and a list of Support FAQs in an accordion.
 ### Events
 #### Registered
 #### Handled
-|Name|Action|
+|Name|Event|Action|
 |-|-|-|
-|init|FetchFAQList|
+|init|--|FetchFAQList|
