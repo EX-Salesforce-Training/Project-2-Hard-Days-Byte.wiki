@@ -2,5 +2,5 @@
 ## [Aura Lightning Components](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Components)
 ## [Aura Apex Controllers](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Apex-Controllers)
 ## [Deployment Instructions](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte#login-to-org-and-push-source)
-## [Partner Setup]()
+## [Partner Setup](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte#setup-users)
 ## [Permissions]()
