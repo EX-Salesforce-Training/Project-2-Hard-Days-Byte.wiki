@@ -16,11 +16,11 @@ Shows partner three latest open cases and allows them to see all of their open c
 |FetchAllCases|Fetches, through the use of the Apex Controller, the list of the partner's open cases.|
 
 ### Attributes
-|Name|Type|Purpose|
-|-|-|-|
-|caseList|Case[]|List of partner's last three open cases.|
-|allCases|Case[]|List of partner's open cases.|
-|isOpen|Boolean|Determines whether or not the modal is shown.|
+|Name|Type|Default|Purpose|
+|-|-|-|-|
+|caseList|Case[]|--|List of partner's last three open cases.|
+|allCases|Case[]|--|List of partner's open cases.|
+|isOpen|Boolean|False|Determines whether or not the modal is shown.|
 
 ### Apex Controller
 |Name|Purpose|
