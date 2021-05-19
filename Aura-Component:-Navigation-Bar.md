@@ -13,10 +13,10 @@ Component that displays the navigation bar; navbar options depend on if user is 
 |isLogged|Checks, through use of Apex controller, if the current user is logged in or not; stores boolean in component attribute.|
 
 ### Attributes
-|Name|Type|Purpose|
-|-|-|-|
-|userType|String|Deprecated.|
-|isLogged|Boolean|Stores whether user is logged in or not.|
+|Name|Type|Default|Purpose|
+|-|-|-|-|
+|userType|String|--|Deprecated.|
+|isLogged|Boolean|False|Stores whether user is logged in or not.|
 
 ### Apex Controller
 |Name|Purpose|
