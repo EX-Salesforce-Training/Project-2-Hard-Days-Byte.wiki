@@ -1,2 +1,3 @@
+- [AuraStoreController](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Apex-Controller:-AuraStoreController)
 - [NavBarController](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Apex-Controller:-NavBarController)
 - [SupportController](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Apex-Controller:-SupportController)
