@@ -12,9 +12,9 @@ Component that displays an intro and a list of Support FAQs in an accordion.
 |FetchFAQs|Retrieves list of Support_FAQ__c records and sets it in component attribute.|
 
 ### Attributes
-|Name|Type|Purpose|
-|-|-|-|
-|faqList|Support_FAQ__c[]|Holds the list of Support_FAQ__c records to be displayed.|
+|Name|Type|Default|Purpose|
+|-|-|-|-|
+|faqList|Support_FAQ__c[]|--|Holds the list of Support_FAQ__c records to be displayed.|
 
 ### Apex Controller
 |Name|Purpose|
