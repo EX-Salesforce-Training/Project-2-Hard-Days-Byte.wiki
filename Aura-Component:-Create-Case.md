@@ -34,10 +34,9 @@ Shows modal to allow for the creation of a new case.
 #### Registered
 |Name|Type|Purpose|
 |-|-|-|
-|UpdateCases|c:UpdateCaseList|Sends the currentPage parameter to the CurrentPage component to handle displaying current page.|
+|UpdateCases|c:UpdateCaseList|Sends application event to the OpenCases component to update the case lists.|
 
 #### Handled
 |Name|Event|Action|
 |-|-|-|
 |init|--|DoInit|
-|--|c:UpdateCaseList|UpdateCases|
