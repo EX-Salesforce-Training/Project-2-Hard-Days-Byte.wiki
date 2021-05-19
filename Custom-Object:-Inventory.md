@@ -1,6 +1,7 @@
 ### API Name: Inventory__c
 |Label |Api Name |Data Type |Notes|
 |------|---------|----------|-----|
+|Featured | Featured__c | Checkbox | Checked if Asteria has deemed it worthy||
 |Inventory Name |Name |Auto Number ||
 |InventorySelfLookup |InventorySelfLookup__c |Lookup(Inventory) ||
 |Item Price |Item_Price__c |Formula(Currency) |Calculates the Inventory item's price based on the formula: Unit_Price__c * Weight__c.|
