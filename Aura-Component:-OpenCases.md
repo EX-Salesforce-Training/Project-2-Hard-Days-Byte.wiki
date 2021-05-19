@@ -1,4 +1,4 @@
-# OpenCases
+# Open Cases
 Shows partner three latest open cases and allows them to see all of their open cases if they so wish.
 
 ### Controller Methods
