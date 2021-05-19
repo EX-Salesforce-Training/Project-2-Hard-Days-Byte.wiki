@@ -16,14 +16,14 @@ Shows modal to allow for the creation of a new case.
 |HandleSave|Validates the inputs from the CreateCase modal, saves the case to the database through the Apex Controller, and finally closes/empties the modal.|
 
 ### Attributes
-|Name|Type|Purpose|
-|-|-|-|
-|isOpen|Boolean|Determines whether or not the modal is shown.|
-|userName|String|Stores the partner's name for the CreateCase modal.|
-|productValues|String[]|Stores the values of the Product picklist.|
-|typeValues|String[]|Stores the values of the Type picklist.|
-|reasonValues|String[]|Stores the values of the Reason picklist.|
-|newCase|Case|Stores the values of the CreateCase modal form in an attribute.|
+|Name|Type|Default|Purpose|
+|-|-|-|-|
+|isOpen|Boolean|False|Determines whether or not the modal is shown.|
+|userName|String|CustomerName|Stores the partner's name for the CreateCase modal.|
+|productValues|String[]|--|Stores the values of the Product picklist.|
+|typeValues|String[]|--|Stores the values of the Type picklist.|
+|reasonValues|String[]|--|Stores the values of the Reason picklist.|
+|newCase|Case|{Empty Case}|Stores the values of the CreateCase modal form in an attribute.|
 
 ### Apex Controller
 |Name|Purpose|
