@@ -1,0 +1,29 @@
+# SupportFAQs
+
+
+### Controller Methods
+|Name|Purpose|
+|-|-|
+|FetchFAQList|Hands Component over to the helper to put Support_FAQ__c record list in component attribute.|
+
+### Helper Methods
+|Name|Purpose|
+|-|-|
+|FetchFAQs|Retrieves list of Support_FAQ__c records and sets it in component attribute.|
+
+### Attributes
+|Name|Purpose|
+|-|-|
+|faqList|Holds the list of Support_FAQ__c records to be displayed.|
+
+### Apex Controller
+|Name|Purpose|
+|-|-|
+|FetchFAQList|Hands Component over to the helper to put FAQ list in component attributes.|
+
+### Events
+#### Registered
+#### Handled
+|Name|Action|Purpose|
+|-|-|-|
+|init|FetchFAQList|Fetches the Support_FAQ__c record list on init.|
