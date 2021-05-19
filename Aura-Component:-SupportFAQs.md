@@ -1,4 +1,4 @@
-# SupportFAQs
+# Support - FAQs
 Component that displays an intro and a list of Support FAQs in an accordion.
 
 ### Controller Methods
