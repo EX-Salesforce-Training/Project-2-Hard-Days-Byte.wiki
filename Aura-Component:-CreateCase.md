@@ -1,4 +1,4 @@
-# CreateCase
+# Create Case
 Shows modal to allow for the creation of a new case.
 
 ### Controller Methods
