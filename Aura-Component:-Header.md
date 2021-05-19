@@ -1,4 +1,4 @@
-# CreateCase
+# Header
 Displays header for the experience site.
 
 ### Controller Methods
