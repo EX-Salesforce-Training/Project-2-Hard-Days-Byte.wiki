@@ -31,5 +31,5 @@ Component that displays the navigation bar; navbar options depend on if user is 
 
 #### Handled
 |Name|Action|
-|-|-|-|
+|-|-|
 |init|doInit|
