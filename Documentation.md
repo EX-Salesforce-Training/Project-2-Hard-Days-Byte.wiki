@@ -1,5 +1,5 @@
 ## [Custom Objects]()
-## [Aura Lightning Components]()
+## [Aura Lightning Components](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Components)
 ## [Aura Apex Controllers](https://github.com/EX-Salesforce-Training/Project-2-Hard-Days-Byte/wiki/Aura-Apex-Controllers)
 ## [Deployment Instructions]()
 ## [Partner Setup]()
