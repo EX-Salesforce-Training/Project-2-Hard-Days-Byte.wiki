@@ -31,6 +31,11 @@ Shows modal to allow for the creation of a new case.
 |SupportController|Handles the insert of the new case into the database, as well as fetching the init values.|
 
 ### Events
+#### Registered
+|Name|Type|Purpose|
+|-|-|-|
+|UpdateCases|c:UpdateCaseList|Sends the currentPage parameter to the CurrentPage component to handle displaying current page.|
+
 #### Handled
 |Name|Event|Action|
 |-|-|-|
