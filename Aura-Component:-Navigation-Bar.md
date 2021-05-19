@@ -14,7 +14,7 @@ Component that displays the navigation bar; navbar options depend on if user is 
 
 ### Attributes
 |Name|Type|Purpose|
-|-|-|
+|-|-|-|
 |userType|String|Deprecated.|
 |isLogged|Boolean|Stores whether user is logged in or not.|
 
