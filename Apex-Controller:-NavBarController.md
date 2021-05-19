@@ -1,4 +1,4 @@
-# NavBarController
+# Navigation Bar Controller
 Determines the user's type (guest or PowerPartner) so the navbar can display the correct options, as well as the current page.
 
 ### Controller Methods
