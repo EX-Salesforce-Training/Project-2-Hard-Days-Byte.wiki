@@ -1,2 +1,2 @@
-Title: SupportPage
+## SupportPage
 Container for all of the support components.
