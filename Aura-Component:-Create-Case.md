@@ -31,7 +31,6 @@ Shows modal to allow for the creation of a new case.
 |SupportController|Handles the insert of the new case into the database, as well as fetching the init values.|
 
 ### Events
-#### Register
 #### Handled
 |Name|Event|Action|
 |-|-|-|
